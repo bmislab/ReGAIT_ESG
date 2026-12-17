@@ -69,6 +69,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 # In publications, please reference:
+Gracia, D. I., Iáñez, E., Ortiz, M., & Azorín, J. M. (2026). An Electrospinography Database of Gait-Related Tasks and Motor Imagery Exercises. Scientific Data 13, 1330. DOI: 10.3390/bios16020082 [DOI: 10.1038/s41597-026-07592-7](https://doi.org/10.1038/s41597-026-07592-7)
 
 # Funding
 This publication is part of grant PID2021-124111OB-C31 and PID2024-156759OB-C31, funded by MICIU/AEI/10.13039/501100011033 and by ERDF, EU. This research has been also supported by grant CIACIF/2022/108 funded by ``Consellería de Educación, Universidades y Empleo (Generalitat Valenciana)" and the European Social Fund.
